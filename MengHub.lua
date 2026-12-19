@@ -20,7 +20,7 @@ local CONFIG = {
 			Label = "FARM",
 			Icon = "🌾",
 			FileName = "ALex-HUBl.lua",
-			Url = "https://raw.githubusercontent.com/mengnoob1-tech/Alex-HUB/refs/heads/main/ALex-HUBl.lua",
+			Url = "https://raw.githubusercontent.com/mengnoob1-tech/Alex-HUB/refs/heads/main/ALex-HUB.lua",
 		},
 		Mining = {
 			Label = "MINING",
